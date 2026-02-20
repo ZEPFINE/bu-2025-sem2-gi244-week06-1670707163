@@ -39,6 +39,7 @@ public class PlayerControllerExam05 : MonoBehaviour
             transform.position = new Vector3(xRange, transform.position.y, transform.position.z);
         }
 
+        
         if (shootAction.triggered && maxBulletCount > 0)
         {
             Instantiate(projectilePrefab, transform.position, transform.rotation);

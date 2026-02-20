@@ -5,14 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8c3ba92a-a6ef-4ce9-9f01-09b14435e487" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-01.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-01.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-02.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-02.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam02.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam02.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam03.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam03.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam05.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Exam/PlayerControllerExam05.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.bu-2025-sem2-gi244-week06-1670707163/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.bu-2025-sem2-gi244-week06-1670707163/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-06.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Exams/Exam-06.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Exam/CameraControlExam06.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Exam/CameraControlExam06.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Exam/WaveSpawnManagerExam04.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Exam/WaveSpawnManagerExam04.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -97,7 +93,7 @@
       <option name="presentableId" value="Default" />
       <updated>1771575577645</updated>
       <workItem from="1771575579409" duration="33000" />
-      <workItem from="1771575635770" duration="4945000" />
+      <workItem from="1771575635770" duration="5604000" />
     </task>
     <servers />
   </component>
