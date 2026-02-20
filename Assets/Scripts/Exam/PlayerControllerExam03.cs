@@ -34,6 +34,12 @@ public class PlayerControllerExam03 : MonoBehaviour
         {
             transform.position = new Vector3(xRange, transform.position.y, transform.position.z);
         }
+        
+
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            enableAutoFireMode = !enableAutoFireMode;
+        }
 
         if (shootAction.triggered)
         {
